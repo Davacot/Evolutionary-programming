@@ -1,0 +1,8 @@
+method,best,mean,median,std,worst,feasible_share,mean_time_s,evals
+repair_day,208,208,208,0,208,1.00,10.321,20000
+penalty_day,207,204.8,205,1.105,203,1.00,0.202,20000
+penalty_soft,207,205.3,205.5,1.38,202,1.00,0.185,20000
+repair_onepoint,208,208,208,0,208,1.00,8.791,20000
+repair_noswap,208,208,208,0,208,1.00,7.712,20000
+random_repair,208,207.5,207.5,0.513,207,1.00,34.854,20000
+random_raw,,,,,,0.00,0.061,20000

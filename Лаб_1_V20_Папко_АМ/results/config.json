@@ -1,0 +1,88 @@
+{
+  "variant": 20,
+  "d": 7,
+  "bounds": [
+    -15.0,
+    15.0
+  ],
+  "runs": 20,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "max_evals": 70000,
+  "base_config": {
+    "pop_size": 100,
+    "max_evals": 70000,
+    "selection": "tournament",
+    "tournament_k": 3,
+    "rank_pressure": 1.8,
+    "crossover": "sbx",
+    "pc": 0.9,
+    "eta_c": 15.0,
+    "blx_alpha": 0.5,
+    "pm": null,
+    "sigma0": 0.1,
+    "adaptive_sigma": true,
+    "sigma_min": 1e-09,
+    "sigma_max": 0.5,
+    "adapt_factor": 0.85,
+    "target_success": 0.2,
+    "elite": 2,
+    "restart_stall": 20,
+    "restart_tol": 1e-06,
+    "seed": 1
+  },
+  "one_factor_changes": {
+    "base": {},
+    "no_restart": {
+      "restart_stall": 0
+    },
+    "fixed_sigma": {
+      "adaptive_sigma": false
+    },
+    "rank_sel": {
+      "selection": "rank"
+    },
+    "blx_cross": {
+      "crossover": "blx"
+    },
+    "pop50": {
+      "pop_size": 50
+    },
+    "pop200": {
+      "pop_size": 200
+    }
+  },
+  "best_base_run": {
+    "seed": 2,
+    "f": 0.006550153546014348,
+    "x": [
+      -0.9988210205639874,
+      -0.8731043074853595,
+      -0.9663923106934469,
+      -1.1677522169773997,
+      -1.117607051338661,
+      -0.9601432829476906,
+      -0.8246315507322084
+    ]
+  }
+}
